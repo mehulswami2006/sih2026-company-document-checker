@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
+.venv_win/
+.env
+*.env
+google-vision-key.json
+.codex-build-clearpath/
+frontend/node_modules/
+frontend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep

@@ -1,0 +1,204 @@
+[
+  {
+    "product_name": "Nature's Harvest Whole Wheat Atta 5kg",
+    "image_filename": "product_01.png",
+    "is_compliant_expected": true,
+    "title": "Nature's Harvest Whole Wheat Atta 5kg | High Fibre | Stone Ground",
+    "description": "MRP Rs. 260 inclusive of all taxes. Net Qty: 5 kg. Unit Price: Rs. 5.20 per 100g. Manufactured by Agri Foods Pvt. Ltd., Plot 14, Industrial Area, Sector 5, Ludhiana, Punjab - 141 003.",
+    "bullet_points": [
+      "Net Quantity: 5 kg",
+      "MRP: Rs. 260 (Inclusive of all taxes)",
+      "100% stone-ground whole wheat",
+      "Manufacturer: Agri Foods Pvt. Ltd., Ludhiana",
+      "Unit Price: Rs. 5.20 per 100g"
+    ]
+  },
+  {
+    "product_name": "Bertolli Extra Virgin Olive Oil 500ml",
+    "image_filename": "product_02.png",
+    "is_compliant_expected": true,
+    "title": "Bertolli Extra Virgin Olive Oil 500ml | Cold Pressed | Imported from Italy",
+    "description": "MRP Rs. 750 inclusive of all taxes. Net Content: 500ml. Unit Price: Rs. 150 per 100ml. Imported by: Hindustan Unilever Limited, Unilever House, Andheri (E), Mumbai - 400 099.",
+    "bullet_points": [
+      "Net Content: 500 ml",
+      "MRP: Rs. 750 (Inclusive of all taxes)",
+      "Cold pressed, extra virgin grade",
+      "Importer: Hindustan Unilever Limited, Mumbai",
+      "Unit Price: Rs. 150 per 100ml"
+    ]
+  },
+  {
+    "product_name": "Britannia Good Day Cashew Cookies 600g",
+    "image_filename": "product_03.png",
+    "is_compliant_expected": true,
+    "title": "Britannia Good Day Cashew Cookies 600g",
+    "description": "MRP Rs. 80 inclusive of all taxes. Net Wt: 600g. Unit Price: Rs. 13.33 per 100g. Manufactured by Britannia Industries Limited, 5/1A Hungerford Street, Kolkata - 700 017.",
+    "bullet_points": [
+      "Net Weight: 600g",
+      "MRP: Rs. 80 (Inclusive of all taxes)",
+      "Real cashew pieces baked in",
+      "Manufacturer: Britannia Industries Limited, Kolkata",
+      "Unit Price: Rs. 13.33 per 100g"
+    ]
+  },
+  {
+    "product_name": "Dove Intense Repair Shampoo 340ml",
+    "image_filename": "product_04.png",
+    "is_compliant_expected": true,
+    "title": "Dove Intense Repair Shampoo 340ml | Damage Repair | With Keratin Actives",
+    "description": "MRP Rs. 295 inclusive of all taxes. Net Content: 340ml. Unit Price Rs. 86.76 per 100ml. Manufactured by Hindustan Unilever Limited, Silvassa, D&NH.",
+    "bullet_points": [
+      "Net Content: 340 ml",
+      "MRP: Rs. 295 (Inclusive of all taxes)",
+      "Keratin actives for intense repair",
+      "Manufacturer: HUL, Silvassa, D&NH - 396 230",
+      "Unit Price: Rs. 86.76 per 100ml"
+    ]
+  },
+  {
+    "product_name": "Bisleri Mineral Water 500ml (Pack of 24)",
+    "image_filename": "product_05.png",
+    "is_compliant_expected": true,
+    "title": "Bisleri Mineral Water 500ml - Pack of 24 | Bisleri",
+    "description": "MRP: Rs. 20 per bottle, inclusive of all taxes. Net Content per bottle: 500 ml. Pack of 24 N. Unit Price Rs. 4.00 per 100ml. Manufactured by Bisleri International Pvt. Ltd., Vile Parle (E), Mumbai - 400 099.",
+    "bullet_points": [
+      "Pack of 24 N",
+      "Net Content per bottle: 500 ml",
+      "MRP per bottle: Rs. 20 (Inclusive of all taxes)",
+      "Manufacturer: Bisleri International Pvt. Ltd., Mumbai",
+      "Unit Price: Rs. 4.00 per 100ml"
+    ]
+  },
+  {
+    "product_name": "GreenFarm Organic Turmeric Powder 200g",
+    "image_filename": "product_06.png",
+    "is_compliant_expected": false,
+    "title": "GreenFarm Organic Turmeric Powder 200g | NPOP Certified",
+    "description": "Net Qty: 200g. Unit Price Rs. 4.50 per 100g. Manufactured by GreenFarm Organics, Village Rampur, Satna, MP - 485 001. Price: Contact seller.",
+    "bullet_points": [
+      "Net Quantity: 200g",
+      "NPOP Organic Certified",
+      "No artificial colours or preservatives",
+      "Manufacturer: GreenFarm Organics, Satna, MP"
+    ]
+  },
+  {
+    "product_name": "ZestUp Energy Drink 250ml",
+    "image_filename": "product_07.png",
+    "is_compliant_expected": false,
+    "title": "ZestUp Energy Drink 250ml | Caffeine + Vitamins | Tropical Flavour",
+    "description": "MRP Rs. 99. Net Content: 250ml. Unit Price Rs. 39.60 per 100ml. Manufactured by ZestUp Beverages Ltd., Gurugram, Haryana.",
+    "bullet_points": [
+      "Net Content: 250 ml",
+      "MRP: Rs. 99",
+      "Contains caffeine: 32mg per 100ml",
+      "Manufacturer: ZestUp Beverages Ltd., Gurugram",
+      "Unit Price: Rs. 39.60 per 100ml"
+    ]
+  },
+  {
+    "product_name": "CrispBite Potato Chips Masala 100g",
+    "image_filename": "product_08.png",
+    "is_compliant_expected": false,
+    "title": "CrispBite Masala Potato Chips 100g | Extra Crispy | No Preservatives",
+    "description": "MRP Rs. 30 inclusive of all taxes. Net Wt: 100g. Unit Price Rs. 30 per 100g. Best before 3 months from manufacture.",
+    "bullet_points": [
+      "Net Weight: 100g",
+      "MRP: Rs. 30 (Inclusive of all taxes)",
+      "Masala flavoured, extra crispy",
+      "Unit Price: Rs. 30.00 per 100g"
+    ]
+  },
+  {
+    "product_name": "PureBlend Cold Pressed Coconut Oil 500 units",
+    "image_filename": "product_09.png",
+    "is_compliant_expected": false,
+    "title": "PureBlend Cold Pressed Coconut Oil 500 units | Kerala Origin",
+    "description": "Net Qty: 500 units. MRP: Rs. 380 inclusive of all taxes. No unit price declared. Manufactured by Kerala Naturals Pvt. Ltd., Thrissur, Kerala.",
+    "bullet_points": [
+      "Net Quantity: 500 units (non-standard)",
+      "MRP: Rs. 380 (Inclusive of all taxes)",
+      "Cold pressed, no chemicals",
+      "Manufacturer: Kerala Naturals Pvt. Ltd., Thrissur, Kerala"
+    ]
+  },
+  {
+    "product_name": "DailyNeed Basmati Rice Premium 1kg",
+    "image_filename": "product_10.png",
+    "is_compliant_expected": false,
+    "title": "DailyNeed Basmati Rice Premium 1kg | Long Grain | Aged",
+    "description": "MRP Rs. 120 inclusive of all taxes. Net Wt: 1 kg. Packed by Amrit Foodgrains Pvt. Ltd., A-45 Food Park, Karnal, Haryana - 132 001. No unit price mentioned.",
+    "bullet_points": [
+      "Net Weight: 1 kg",
+      "MRP: Rs. 120 (Inclusive of all taxes)",
+      "Long grain, 2-year aged basmati",
+      "Packer: Amrit Foodgrains Pvt. Ltd., Karnal"
+    ]
+  },
+  {
+    "product_name": "QuickBrew Green Tea 25 bags",
+    "image_filename": "product_11.png",
+    "is_compliant_expected": false,
+    "title": "QuickBrew Green Tea Bags 25N | Himalayan Origin | Natural Antioxidants",
+    "description": "MRP Rs. 150 inclusive of all taxes. Pack of 25 N. Unit Price Rs. 6.00 per bag. Manufactured by Himalayan Tea Co. Ltd. No address provided.",
+    "bullet_points": [
+      "Pack of 25 bags (25 N)",
+      "MRP: Rs. 150 (Inclusive of all taxes)",
+      "Unit Price: Rs. 6.00 per bag",
+      "Manufacturer: Himalayan Tea Co. Ltd. (address not stated)"
+    ]
+  },
+  {
+    "product_name": "FreshBake Multigrain Bread 400g",
+    "image_filename": "product_12.png",
+    "is_compliant_expected": false,
+    "title": "FreshBake Multigrain Bread 400g | 7 Grains | No Maida",
+    "description": "Net Wt: 400g. No MRP declared on label. Manufactured by FreshBake Bakeries Ltd., Plot 22, Phase II, Noida, UP - 201 301. No unit price declared.",
+    "bullet_points": [
+      "Net Weight: 400g",
+      "7-grain blend including oats, ragi, jowar",
+      "Manufacturer: FreshBake Bakeries Ltd., Noida, UP",
+      "No MRP, no unit price declared"
+    ]
+  },
+  {
+    "product_name": "Surf Excel Easy Wash Detergent 1kg",
+    "image_filename": "product_13.png",
+    "is_compliant_expected": true,
+    "title": "Surf Excel Easy Wash Detergent Powder 1kg | Superior Stain Removal",
+    "description": "MRP Rs. 145 inclusive of all taxes. Net Qty: 1 kg. Unit Price Rs. 14.50 per 100g. Manufactured by Hindustan Unilever Limited, 76 Leighton Road, Kolkata, WB - 700 017.",
+    "bullet_points": [
+      "Net Quantity: 1 kg",
+      "MRP: Rs. 145 (Inclusive of all taxes)",
+      "Easy-wash formula for hand and machine wash",
+      "Manufacturer: Hindustan Unilever Limited, Kolkata",
+      "Unit Price: Rs. 14.50 per 100g"
+    ]
+  },
+  {
+    "product_name": "Mystery Spice Blend 50g",
+    "image_filename": "product_14.png",
+    "is_compliant_expected": false,
+    "title": "Mystery Spice Blend | Premium Exotic Spices | Artisanal",
+    "description": "A mysterious blend of exotic spices. No MRP, no net quantity, no manufacturer details, no unit price provided.",
+    "bullet_points": [
+      "Premium artisanal spice blend",
+      "Small batch crafted",
+      "No regulatory information on label"
+    ]
+  },
+  {
+    "product_name": "Lakme 9to5 Naturale Day Cream SPF30 50g",
+    "image_filename": "product_15.png",
+    "is_compliant_expected": true,
+    "title": "Lakme 9to5 Naturale Day Cream SPF30 50g | Natural Extracts | Sun Protection",
+    "description": "MRP Rs. 235 inclusive of all taxes. Net Wt: 50g. Unit Price Rs. 470 per 100g. Manufactured by Hindustan Unilever Limited, Opp. Anand Nagar, Silvassa, Dadra & Nagar Haveli - 396 230.",
+    "bullet_points": [
+      "Net Weight: 50g",
+      "MRP: Rs. 235 (Inclusive of all taxes)",
+      "SPF 30 sun protection",
+      "Manufacturer: HUL, Silvassa, Dadra & Nagar Haveli",
+      "Unit Price: Rs. 470 per 100g"
+    ]
+  }
+]

@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design Tokens ─────────────────────────────────────────────────────────── */
+:root {
+  --ink:     #0D0D0D;
+  --paper:   #FAF9F6;
+  --rule:    #1A1A1A;
+  --muted:   #6B6B6B;
+  --subtle:  #E8E6E1;
+  --ikb:     #0038FF;   /* International Klein Blue — sole accent */
+  --ikb-dim: #002DCC;
+  --ok:      #1A6B1A;
+  --warn:    #8B5000;
+  --danger:  #B91010;
+}
+
+/* ── Base Reset ────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── Typography Scale ──────────────────────────────────────────────────────── */
+.font-serif   { font-family: 'Playfair Display', Georgia, serif; }
+.font-mono    { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+.font-sans    { font-family: 'DM Sans', system-ui, sans-serif; }
+
+/* Display — oversized editorial headers */
+.text-display {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+/* ── Rule Lines ────────────────────────────────────────────────────────────── */
+.border-rule  { border-color: var(--ink); }
+.border-subtle { border-color: var(--subtle); }
+
+/* ── Buttons ───────────────────────────────────────────────────────────────── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ikb);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border: 2px solid var(--ikb);
+  cursor: pointer;
+  transition: background 80ms, color 80ms;
+}
+.btn-primary:hover {
+  background: #fff;
+  color: var(--ikb);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border: 1.5px solid var(--ink);
+  cursor: pointer;
+  transition: background 80ms, color 80ms;
+}
+.btn-ghost:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--danger);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border: 1.5px solid var(--danger);
+  cursor: pointer;
+  transition: background 80ms, color 80ms;
+}
+.btn-danger:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* ── Form Controls ─────────────────────────────────────────────────────────── */
+.field-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid #C8C5BE;
+  padding: 8px 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 120ms;
+}
+.field-input::placeholder { color: #ABABAB; }
+.field-input:focus { border-bottom-color: var(--ikb); }
+
+.field-select {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid #C8C5BE;
+  padding: 8px 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+  transition: border-color 120ms;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L5 5L9 1' stroke='%230D0D0D' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 4px center;
+}
+.field-select:focus { border-bottom-color: var(--ikb); }
+
+.field-textarea {
+  width: 100%;
+  background: #F4F2EE;
+  border: 1.5px solid transparent;
+  padding: 10px 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  outline: none;
+  resize: vertical;
+  transition: border-color 120ms;
+}
+.field-textarea:focus { border-color: var(--ikb); }
+
+/* ── Status Chips ──────────────────────────────────────────────────────────── */
+.chip {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border: 1px solid;
+}
+.chip-draft        { color: var(--muted);   border-color: var(--muted); }
+.chip-submitted    { color: var(--ikb);     border-color: var(--ikb); }
+.chip-under_review { color: var(--warn);    border-color: var(--warn); }
+.chip-approved     { color: var(--ok);      border-color: var(--ok); }
+.chip-rejected     { color: var(--danger);  border-color: var(--danger); }
+.chip-renewal_due  { color: #8B4000;        border-color: #8B4000; }
+.chip-open         { color: var(--ikb);     border-color: var(--ikb); }
+.chip-resolved     { color: var(--ok);      border-color: var(--ok); }
+.chip-escalated    { color: var(--danger);  border-color: var(--danger); }
+.chip-on_track     { color: var(--ok);      border-color: var(--ok); }
+.chip-at_risk      { color: var(--warn);    border-color: var(--warn); }
+.chip-breached     { color: var(--danger);  border-color: var(--danger); }
+
+/* ── Nav Link ──────────────────────────────────────────────────────────────── */
+.nav-link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FAF9F6;
+  opacity: 0.6;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: opacity 80ms, border-color 80ms;
+  background: none;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+}
+.nav-link:hover    { opacity: 1; }
+.nav-link.active   { opacity: 1; border-bottom-color: var(--ikb); }
+
+/* ── Table ─────────────────────────────────────────────────────────────────── */
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--ink);
+  text-align: left;
+  white-space: nowrap;
+}
+.data-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--subtle);
+  font-size: 13px;
+  color: var(--ink);
+  vertical-align: top;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tbody tr {
+  transition: background 80ms;
+}
+.data-table tbody tr:hover { background: #F0EDE8; }
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--subtle); }
